@@ -17,3 +17,5 @@ build/
 docs/images/lean-environment-setup-multimodal.png
 docs/images/lean-environment-setup.png
 docs/images/lean-runtime-flow.png
+
+.verification/

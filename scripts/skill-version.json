@@ -1,0 +1,22 @@
+{
+  "repository": "VeryMath/AI4Math-Lean-Agents",
+  "ref": "main",
+  "skills": {
+    "SKILL.md": ".",
+    "skills/SKILL.md": "skills",
+    "skills/lean-formalization/SKILL.md": "skills/lean-formalization",
+    "skills/lean-setup/SKILL.md": "skills/lean-setup"
+  },
+  "dependencies": {
+    "skills/lean-formalization": [
+      "skills/lean-runtime"
+    ],
+    "skills/lean-setup": [
+      "skills/lean-runtime"
+    ]
+  },
+  "readmes": [
+    "README.md",
+    "README.zh-CN.md"
+  ]
+}
