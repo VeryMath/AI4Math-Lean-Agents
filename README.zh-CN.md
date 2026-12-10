@@ -18,6 +18,10 @@ Lean/mathlib validation workflows。
   <a href="https://github.com/VeryMath/AI4Math-Lean-Agents"><img alt="GitHub Stars" src="https://img.shields.io/github/stars/VeryMath/AI4Math-Lean-Agents?style=social"></a>
 </p>
 
+## 更新记录
+
+- **2026-12-10** — 增加基于 Git Tree SHA 的 Skill 版本检查、本地修改保护、科研任务版本记录及持续集成验证。
+
 ## 这个仓库是什么
 
 本仓库是 AI4Math 的 Lean agent skills 主页。它让 coding agent 能够按结构化
@@ -169,3 +173,8 @@ coding-agent-first 路径；Numina、Archon、Lean LSP/MCP 或其他 backend ada
 这些项目用于说明 setup、proof-state loop、retrieval、validation 和 failure
 handoff 等设计来源。除非另有明确说明，本仓库不内置、不复刻、不替代，也不声称
 兼容原系统。
+
+
+## Skill 版本维护
+
+保留完整 Git 仓库及原有链接安装方式。使用 Python 3.10+ 和 Git 运行 `scripts/check_skill_version.py`，传入 `--skill` 指定的绝对 SKILL.md 路径和 `--task-dir` 指定的任务记录目录（位于安装仓库之外）。检查仅获取 Git 对象，更新须经用户批准；任务期间固定版本。无 Git 历史的独立副本无法确认来源版本。修改 Skill 时在各根 README 增加日期和一句说明，CI 检查覆盖情况及更新记录。
