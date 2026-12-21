@@ -50,6 +50,7 @@ REQUIRED_RUNTIME_FILES = [
     "scripts/numina_runtime.py",
     "scripts/smoke_test.py",
     "scripts/validate_patch.py",
+    "scripts/ReviewSyntax.lean",
     "scripts/extract_minimal_failure.py",
 ]
 REQUIRED_COMMANDS = {
@@ -396,7 +397,7 @@ def verify(
         "discovery_boundaries": bool(discovery_boundaries.get("ok")),
         "lean_setup_entrypoint": bool(lean_setup_entrypoint.get("ok")),
         "dry_run_prove": bool(dry_run.get("ok") and dry_run.get("status") == "dry_run"),
-        "patch_guard": bool(not review.get("ok") and review.get("findings")),
+        "patch_guard": any(item["kind"] == "sorry" for item in review["forbidden_findings"]),
         "minimal_failure": bool(failure.get("ok") and failure.get("minimal_failure", {}).get("snippet")),
         "bundled_smoke_test": bool(smoke.get("ok") and smoke.get("status") == "dry_run" and Path(smoke.get("smoke_file", "")).exists()),
         "package_hygiene": bool(hygiene.get("ok")),
