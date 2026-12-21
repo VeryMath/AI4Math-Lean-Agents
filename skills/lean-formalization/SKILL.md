@@ -1,6 +1,6 @@
 ---
 name: lean-formalization
-description: Use for interactive Lean 4 formal verification by coding agents with reusable Lean/mathlib workspaces, theorem formalization, proof repair, sorry completion, patch review, optional adapter-first Lean-specialist backend work, and minimal failure handoff.
+description: Use for Lean 4 theorem search in Mathlib, translating informal statements and auditing their meaning, theorem formalization, proof repair, sorry completion, patch review and local validation.
 ---
 
 
@@ -13,6 +13,8 @@ Before using this Skill for a research task, resolve this SKILL.md to its actual
 If `pinned=true`, use that version and keep it unchanged; repeat this check when reloading the Skill. For `update_available`, `different_version`, `local_ahead`, `stale`, or `locally_modified`, briefly show the upstream status and available change summary, then ask whether to keep the current version or update. Never overwrite local modifications or automatically update. After the user chooses the version, rerun with `--pin` and the same task directory. An approved update must be checked again from the updated checkout before pinning. For `unknown`, report the reason; if a local Git snapshot is available and the user chooses to proceed, pin it without claiming it is current. If the checker or Git checkout is unavailable, report that version verification is unavailable. On `task_version_changed`, stop using the changed Skill for the current task. Never delete or replace an existing task record to bypass this check.
 
 # Lean Formalization
+
+For a lemma lookup or statement comparison, open [theorem search and statement checks](references/statement-checks.md) before proof search. Report matching declarations, exact types and unresolved translation decisions separately.
 
 Use this skill when the user wants a coding agent to do Lean 4 formalization, proof repair, theorem transcription, sorry completion, review of a Lean patch, or optional Lean-specialist backend work.
 
