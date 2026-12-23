@@ -19,6 +19,7 @@ and local Lean/mathlib validation.
 </p>
 
 ## Changelog
+- **2026-12-21** — Add Mathlib lemma lookup and informal statement checks.
 
 - **2026-12-10** — Add a host-independent Skill Version Check Protocol with Git Tree SHA update checks, local-change protection, research task version records, and CI validation.
 
@@ -37,6 +38,8 @@ do not invoke it as a standalone Skill.
 Backend integration is adapter-first. Built-in recommended adapter: official Numina Lean Agent runtime. Numina and Archon are recommended adapter candidates, not defaults or hard requirements. Other Lean-specialist backends may be connected by the coding agent through the backend adapter checklist; do not call any backend until deployment, readiness checks, invocation, validation, and failure triage are documented.
 
 ## Skill Packages
+
+[Mathlib theorem search and statement checks](skills/lean-formalization/references/statement-checks.md) are available through `lean-formalization`.
 
 | Package | Use it for | Start here |
 | --- | --- | --- |

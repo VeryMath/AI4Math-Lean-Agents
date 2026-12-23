@@ -1,5 +1,7 @@
 # Lean Formalization
 
+See [the two Mathlib examples](references/statement-checks.md) for theorem search and informal statement checks.
+
 `lean-formalization` is the concrete AI4Math skill entrypoint for Lean 4
 formalization, proof repair, theorem transcription, `sorry` completion, Lean
 patch review, local validation, and adapter-first optional Lean-specialist
