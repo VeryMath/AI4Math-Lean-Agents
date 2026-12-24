@@ -14,6 +14,13 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Install Lean for syntax review
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y elan
+          elan default leanprover/lean4:v4.24.0
+          lean --version
+
       - name: Run unit tests
         run: |
           PYTHONDONTWRITEBYTECODE=1 python -m unittest discover -s skills/lean-runtime/tests

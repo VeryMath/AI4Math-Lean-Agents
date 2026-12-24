@@ -21,6 +21,8 @@ and local Lean/mathlib validation.
 ## Changelog
 - **2026-12-21** — Add Mathlib lemma lookup and informal statement checks.
 
+- **2026-12-21** — Check complete Lean signatures and scopes and reject missing targets, changed statements and proof placeholders.
+
 - **2026-12-10** — Add a host-independent Skill Version Check Protocol with Git Tree SHA update checks, local-change protection, research task version records, and CI validation.
 
 ## What This Repository Is
