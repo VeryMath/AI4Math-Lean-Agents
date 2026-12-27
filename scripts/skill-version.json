@@ -1,6 +1,11 @@
 {
   "repository": "VeryMath/AI4Math-Lean-Agents",
   "ref": "main",
+  "schema_version": 2,
+  "packages": {
+    "skills/lean-formalization":{"id":"lean-formalization","version":"0.1.0-preview.1","channel":"preview","result_impact":"none","change":"Register the public entry and shared runtime.","checks":["python -m unittest discover -s skills/lean-runtime/tests -p test_validate_patch.py"]},
+    "skills/lean-setup":{"id":"lean-setup","version":"0.1.0-preview.1","channel":"preview","result_impact":"none","change":"Register shared runtime requirements.","checks":["python skills/lean-runtime/scripts/ai4m_lean.py --help"]}
+  },
   "skills": {
     "SKILL.md": ".",
     "skills/SKILL.md": "skills",
