@@ -19,6 +19,7 @@ Lean/mathlib validation workflows。
 </p>
 
 ## 更新记录
+- **2026-12-27** — 分别登记 Lean 4 证明和环境检查的常见表达。
 - **2026-12-27** — 增加双语任务检索、独立预览版本、依赖变化报告和离线检查，详见[任务目录](scripts/skill-catalog.json)和[方法版本](scripts/skill-version.json)。
 - **2026-12-21** — 新增 Mathlib 引理检索及自然语言命题核对。
 
