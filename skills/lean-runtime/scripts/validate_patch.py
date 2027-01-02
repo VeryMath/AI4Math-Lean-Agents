@@ -30,7 +30,7 @@ def review_patch(before_text: str, after_text: str, allow_statement_changes: boo
     statement_changes = []
     for name, before_header in before_decls.items():
         after_header = after_decls.get(name)
-        if after_header and before_header != after_header:
+        if after_header is None or before_header != after_header:
             statement_changes.append({
                 "declaration": name,
                 "before": before_header,
